@@ -5,12 +5,12 @@ hr {
   color: #09c046 !important;
 }
 .form-check-input:checked {
-  background-color: #09c046 !important;
-  border-color: #09c046 !important;
+  background-color: #c07709 !important;
+  border-color: hsl(64, 91%, 39%) !important;
 }
 .btn-primary {
-  background-color: #09c046 !important;
-  border: #09c046 !important;
+  background-color: #091bc0 !important;
+  border: #c009b7 !important;
 }
 .btn-primary:hover {
   opacity: 0.9;
