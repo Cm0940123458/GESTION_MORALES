@@ -27,18 +27,18 @@ table {
   bottom: 20px; /* Espacio desde el borde inferior */
   right: 20px; /* Espacio desde el borde derecho */
   padding: 10px 20px;
-  background-color: #09c046;
-  color: #fff;
+  background-color: #c02409;
+  color: #ffffff;
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 .bi-arrow-left-circle {
   padding: 0px 40px;
-  color: #09c046;
+  color: #090cc0;
 }
 .bi-arrow-left-circle:hover {
-  color: #14ad47;
+  color: #ad2614;
   cursor: pointer;
 }
 a {
